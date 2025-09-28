@@ -79,18 +79,18 @@ git remote -v
 ```
 and you shall see the output as below
 ```shell
-origin  https://gitlab.com/vishmaycode/vishmaycode.git (fetch)
-origin  https://gitlab.com/vishmaycode/vishmaycode.git (push)
+origin  https://github.com/vishmaycode/vishmaycode.git (fetch)
+origin  https://github.com/vishmaycode/vishmaycode.git (push)
 ```
 
 then 
 ```shell
-git remote set-url origin git@gitlab.com:vishmaycode/vishmaycode.git
+git remote set-url origin git@github.com:vishmaycode/vishmaycode.git
 ```
 
 then verify
 ```shell
-ssh -T git@gitlab.com
+ssh -T git@github.com
 ```
 
 -------------------------------------------------------------------------------------
@@ -101,5 +101,5 @@ ssh -T git@gitlab.com
 ssh-keygen -t ed25519 -C "your-email@example.com"
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/id_ed25519
-cat ~/.ssh/id_ed25519.pub  (copy this and add in gitlab)
+cat ~/.ssh/id_ed25519.pub  (copy this and add in github)
 ```
