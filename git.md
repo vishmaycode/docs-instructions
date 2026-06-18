@@ -98,8 +98,6 @@ ssh -T git@github.com
 ### Creating SSH keys
 
 ```shell
-ssh-keygen -t ed25519 -C "your-email@example.com"
-eval "$(ssh-agent -s)"
-ssh-add ~/.ssh/id_ed25519
-cat ~/.ssh/id_ed25519.pub  (copy this and add in github)
+ssh-keygen -t ed25519 -C "your_email@example.com" -f ~/.ssh/vishmay
+cat ~/.ssh/vishmay.pub  (copy this and add in github)
 ```
