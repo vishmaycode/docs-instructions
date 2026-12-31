@@ -10,6 +10,9 @@ adduser --disabled-password --gecos "" wordgame
 passwd wordgame
 
 mkdir -p /srv/www/wordgame/public /srv/www/wordgame/logs
+
+usermod --home /srv/www/wordgame wordgame
+
 chown -R wordgame:wordgame /srv/www/wordgame
 chmod 750 /srv/www/wordgame /srv/www/wordgame/public /srv/www/wordgame/logs
 setfacl -m u:www-data:--x /srv/www/wordgame
